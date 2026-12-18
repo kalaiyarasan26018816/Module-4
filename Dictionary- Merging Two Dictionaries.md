@@ -11,8 +11,22 @@ To write a Python program that merges **two dictionaries** and combines their ke
 
 ## 🧾 Program
 
-Add code here
+```python
+def merge():
+    dict1 = {'a': 1, 'b': 2, 'c': 3}
+    dict2 = {'c': 30, 'd': 4, 'e': 5}
+    merged = {**dict1, **dict2}
+    return merged
+
+print("Merged dictionary:", merge())
+```
 
 ## Output
 
+```
+Merged dictionary: {'a': 1, 'b': 2, 'c': 30, 'd': 4, 'e': 5}
+```
+
 ## Result
+
+The program merged the two dictionaries using the `**` unpacking operator. Both `dict1` and `dict2` contained the key `'c'`, and the value from `dict2` (30) replaced the value from `dict1` (3), giving the merged dictionary `{'a': 1, 'b': 2, 'c': 30, 'd': 4, 'e': 5}`.
