@@ -29,10 +29,28 @@ To write a Python program that sorts a dictionary's:
 
 ---
 
-## 🧪Program
-Add Code here
+## 🧪 Program
+
+```python
+data = {'banana': 3, 'apple': 5, 'cherry': 1, 'date': 4}
+
+print("Original dictionary:", data)
+
+sorted_by_keys = dict(sorted(data.items()))
+print("Sorted by keys:", sorted_by_keys)
+
+sorted_by_values = dict(sorted(data.items(), key=lambda item: item[1]))
+print("Sorted by values:", sorted_by_values)
+```
 
 ## Sample Output
 
+```
+Original dictionary: {'banana': 3, 'apple': 5, 'cherry': 1, 'date': 4}
+Sorted by keys: {'apple': 5, 'banana': 3, 'cherry': 1, 'date': 4}
+Sorted by values: {'cherry': 1, 'banana': 3, 'date': 4, 'apple': 5}
+```
+
 ## Result
 
+The program sorted the dictionary alphabetically by its keys and by its values. Sorting by keys gave `{'apple': 5, 'banana': 3, 'cherry': 1, 'date': 4}`, and sorting by values in ascending order gave `{'cherry': 1, 'banana': 3, 'date': 4, 'apple': 5}`. The values here are numbers, so the value sort is numerical rather than alphabetical; this is the order the `sorted()` call with `key=lambda item: item[1]` produces.
